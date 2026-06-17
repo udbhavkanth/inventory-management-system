@@ -10,15 +10,15 @@ The application allows businesses to manage products, customers, orders, and inv
 
 ### Frontend
 
-https://your-frontend.vercel.app
+https://inventory-management-frontend-gamma-flax.vercel.app/
 
 ### Backend API
 
-https://your-backend.onrender.com
+https://inventory-management-backend-v2er.onrender.com
 
 ### Swagger Documentation
 
-https://your-backend.onrender.com/docs
+https://inventory-management-backend-v2er.onrender.com/docs
 
 ---
 
